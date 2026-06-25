@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>IT Quiz - 1-Savol</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .quiz-card {
+            background-color: pink;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 400px;
+        }
+        h2 { color: #333; }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            background-color: #e4e6eb;
+            color: #333;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .btn:hover { background-color: #d8dadf; }
+        .correct:active { background-color: #2ec4b6; color: white; }
+        .wrong:active { background-color: #e63946; color: white; }
+    </style>
+</head>
+<body>
+
+    <div class="quiz-card">
+        <p>Savol 1 / 4</p>
+        <h2>Veb-saytlarning "suyagi" qaysi tilda yoziladi?</h2>
+        
+        <!-- Variantlar -->
+        <button class="btn correct" onclick="alert('To\'g\'ri javob! Barakalla! 🎉')">A) HTML</button>
+        <button class="btn wrong" onclick="alert('Noto\'g\'ri javob! Qaytadan urinib ko\'ring. ❌')">B) CSS</button>
+        <button class="btn wrong" onclick="alert('Noto\'g\'ri javob! Qaytadan urinib ko\'ring. ❌')">D) JavaScript</button>
+        
+        <br><br>
+        <a href="savol2.html" style="color: #0066cc; text-decoration: none; font-weight: bold;">Keyingi savol ➡️</a>
+    </div>
+
+</body>
+</html>
